@@ -1,0 +1,43 @@
+total 28
+drwxr-x--- 4 rishabhdabas984 rishabhdabas984 4096 Dec  3 18:22 .
+drwxr-xr-x 3 root            root            4096 Dec  3 18:21 ..
+-rw-r--r-- 1 rishabhdabas984 rishabhdabas984  220 Dec  3 18:21 .bash_logout
+-rw-r--r-- 1 rishabhdabas984 rishabhdabas984 3771 Dec  3 18:21 .bashrc
+drwxr-x--- 4 rishabhdabas984 rishabhdabas984 4096 Dec  3 18:22 .cache
+drwxr-x--- 3 rishabhdabas984 rishabhdabas984 4096 Dec  3 18:22 .config
+-rw-rw-r-- 1 rishabhdabas984 rishabhdabas984    0 Dec  3 18:22 .motd_shown
+-rw-r--r-- 1 rishabhdabas984 rishabhdabas984  807 Dec  3 18:21 .profile
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.2  24564 15796 ?        Ss   18:19   0:00 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  18:19   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   18:19   0:00 init-watcher
+root           8  0.0  0.0   3852  2452 hvc0     Sl+  18:19   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          58  0.0  0.2  50456 16908 ?        S<s  18:19   0:00 /usr/lib/systemd/systemd-journald
+systemd+      92  0.0  0.1  22416 14480 ?        Ss   18:19   0:00 /usr/lib/systemd/systemd-resolved
+root          99  0.0  0.1  34904 12384 ?        Ss   18:19   0:00 /usr/lib/systemd/systemd-udevd
+root         191  0.0  0.0   2888  2016 ?        Ss   18:19   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         192  0.0  0.0   4472  3084 ?        Ss   18:19   0:00 /usr/sbin/cron -f -P
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.7G     0  3.7G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.7G  4.0K  3.7G   1% /mnt/wsl
+drivers         533G  251G  283G  48% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.3G  955G   1% /
+none            3.7G   32K  3.7G   1% /mnt/wslg
+none            3.7G     0  3.7G   0% /usr/lib/wsl/lib
+rootfs          3.7G  3.4M  3.7G   1% /init
+none            3.7G  624K  3.7G   1% /run
+none            3.7G     0  3.7G   0% /run/lock
+none            3.7G     0  3.7G   0% /run/shm
+none            3.7G  104K  3.7G   1% /mnt/wslg/versions.txt
+none            3.7G  104K  3.7G   1% /mnt/wslg/doc
+tmpfs           3.7G     0  3.7G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           754M   12K  754M   1% /run/user/1000
+C:\             533G  251G  283G  48% /mnt/c
+D:\             391G  124G  267G  32% /mnt/d
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       617Mi       6.6Gi       4.2Mi       292Mi       6.8Gi
+Swap:          2.0Gi          0B       2.0Gi
