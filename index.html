@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rishabh Dabas | Developer Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #1e293b;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .hero h1 {
+            font-size: 45px;
+            color: #38bdf8;
+        }
+
+        .hero p {
+            margin: 12px 0;
+            font-size: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 11px 22px;
+            margin-top: 20px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        section {
+            padding: 55px 10%;
+        }
+
+        section h2 {
+            color: #38bdf8;
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill {
+            background: #1e293b;
+            padding: 12px 20px;
+            border-radius: 6px;
+            border: 1px solid #334155;
+        }
+
+        .project-card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #334155;
+        }
+
+        .project-card a, .contact a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        .contact p {
+            margin: 10px 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 22px;
+            background: #1e293b;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            nav a {
+                margin-left: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>Rishabh Dabas</h2>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Hi, I'm Rishabh Dabas</h1>
+        <p>B.Tech CSE (Data Science) Student</p>
+        <p>K.R. Mangalam University | Batch 2026–2030</p>
+        <a class="btn" href="#projects">View My Projects</a>
+    </div>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a B.Tech Computer Science and Engineering student
+            specializing in Data Science at K.R. Mangalam University.
+            I am passionate about programming, technology and learning
+            new skills. I am currently building my foundation in Python,
+            web development, Linux and data science.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="skills">
+            <div class="skill">Python</div>
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">Linux</div>
+            <div class="skill">Git & GitHub</div>
+            <div class="skill">Bash Scripting</div>
+            <div class="skill">REST APIs</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="project-card">
+            <h3>DeveloperPortfolio</h3>
+            <p>
+                A beginner developer portfolio demonstrating Linux
+                commands, shell scripting, API interaction, Git,
+                GitHub and project documentation.
+            </p>
+            <a href="https://github.com/rishabhdabas984/DeveloperPortfolio"
+               target="_blank">View Project on GitHub →</a>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <p>GitHub:
+            <a href="https://github.com/rishabhdabas984" target="_blank">
+                github.com/rishabhdabas984
+            </a>
+        </p>
+        <p>LinkedIn:
+            <a href="https://www.linkedin.com/in/rishabh-dabas-b50542431"
+               target="_blank">My LinkedIn Profile</a>
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Rishabh Dabas | Developer Portfolio</p>
+    </footer>
+
+</body>
+</html>
